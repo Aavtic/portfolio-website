@@ -1,0 +1,146 @@
+html {
+  font-family: "Iosevka", Arial, sans-serif;
+}
+
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_item {
+  background: white;
+  font-size: 1.5rem;
+  background-color: #afafaf;
+  border-radius: 8px;
+  padding: 2px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nav_item a:link {
+  color: black;
+}
+
+.nav_item a:visited {
+  color: black;
+}
+
+.nav_item a:visited {
+  color: black;
+}
+
+.nav_item a:hover {
+  color: #00ff00;
+}
+
+
+.nav_item:hover {
+  text-decoration: underline;
+  text-decoration-color: yellow;
+  text-decoration-style: solid;
+  text-decoration-thickness: 2px;
+}
+
+#nav_name {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#nav_end {
+  font-size: 1.2rem;
+  border: 2px solid yellow;
+  box-shadow: 5px 5px 10px 2px rgba(255, 255, 200, 0.5);
+}
+
+#intro {
+  display: flex;
+  justify-content: space-between;
+}
+
+#intro-left {
+  width: 100%;
+}
+
+#intro-name {
+  font-size: 4rem;
+  text-align: center;
+}
+
+
+#intro-languages {
+  font-size: 2rem;
+}
+
+#intro-languages li {
+  color: #333;
+  font-size: 16px;
+  padding: 5px 0;
+  list-style-type: none;
+}
+
+#languages ul li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+#languages {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#languages .card:hover {
+}
+
+.card-heading {
+  text-align: center;
+  font-size: 2rem;
+}
+
+
+
+.cards {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: #afafaf;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+#about-me {
+}
+
+#about-me-heading {
+  font-size: 2rem;
+  text-align: center;
+}
+
+#about-me-desc {
+  
+}
+
+#testimonials {
+}
+
+#testimonials-heading {
+  font-size: 2rem; 
+  text-align: center;
+}
+
+#contact-details {
+  display: flex;
+  justify-content: space-evenly;
+  border: 2px solid;
+}
+
+#contact-me-heading {
+  font-size: 1.5rem;
+}
+
+#contact-online img {
+  vertical-align: text-bottom;
+}
